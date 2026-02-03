@@ -16,12 +16,12 @@ while gc < ch:
     guess = int(input('Guess the number: '))
     
     if guess == num :
-        print('You guessed correctly.🎉you gussed it in {gc} attempts.')
+        print(f'You guessed correctly.🎉you gussed it in {gc} attempts.')
         break
 
     elif gc >= ch:
         print(f'sorry! The number was {num}.Better luck next time.')
-        
+
     elif guess < num:
         print('Try again ! you guessed too low.')
     
